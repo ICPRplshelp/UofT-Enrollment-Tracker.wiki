@@ -35,3 +35,10 @@ For FAS, the program fee only applies in the Fall-Winter term, and essentially m
 
 Not all divisions use program fees. Check the fee structure for your faculty, which can be found in the UofT student account website.
 
+## How does autocomplete work?
+
+If you type the course code without the session, campus, or weight information, the site will autofill it based on your information. The autoformat will prioritize Fall over Winter offerings, and St. George over any other campus.
+
+## How do I quickly navigate through sessions/years?
+
+With your cursor focused on the text box, type `,` to navigate to the previous session and `.` to navigate to the next session, if there is any.
