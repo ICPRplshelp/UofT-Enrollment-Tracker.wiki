@@ -4,9 +4,9 @@ Frequently asked questions about this site, placed here to prevent cramming the 
 
 - **`[NUM]` yr start:** The priority enrollment period start time for students in the year of that course. This only displays for courses offered by FAS or Daniels.
 - **Gen. Enroll:** The start of the general enrollment period in the Faculty of Arts and Science (even if the course displayed is not a(n) FAS course), where students can add a 6th course and enroll in courses they don't have priority for.
-- **The green line to the right of "Enroll end":** First day of classes in the Faculty of Arts and Science
+- **The green line to the left of "Enroll end":** First day of classes in the Faculty of Arts and Science
 - **Enroll end:** Enrollment has closed to the right of this line.
-- **Drop deadline:** You cannot drop this course VIA ACORN after this line.
+- **Drop deadline:** You cannot drop this course using ACORN after this line.
 - **End:** Classes end, and the exam period starts. LWD and CR/NCR options close.
 - **The red line:** If you're viewing a course that was offered in previous years, this line is the corresponding date to today except for the year. For example, if today is August 15th, 2023, and you're viewing a course that was offered in Fall 2022, you would see a read line on the date August 15th, 2022.
 
